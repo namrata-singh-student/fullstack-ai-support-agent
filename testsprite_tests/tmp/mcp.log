@@ -1,0 +1,156 @@
+{"timestamp":"2026-04-23T14:15:00.805Z","level":"info","message":"Tool invocation started","correlationId":"33cc4912-08bd-49fb-bd06-0425b2a395bf","tool":"testsprite_generate_code_and_execute"}
+{"timestamp":"2026-04-23T14:15:01.038Z","level":"info","message":"Tool invocation completed","correlationId":"33cc4912-08bd-49fb-bd06-0425b2a395bf","tool":"testsprite_generate_code_and_execute"}
+{"timestamp":"2026-04-23T14:15:01.017Z","level":"info","message":"Deleted existing file: d:\\FULL STACK AI Projetcs\\fullstack_ai\\testsprite_tests\\tmp\\raw_report.md","correlationId":"33cc4912-08bd-49fb-bd06-0425b2a395bf","tool":"testsprite_generate_code_and_execute"}
+{"timestamp":"2026-04-23T14:15:14.326Z","level":"debug","message":"Generate code and execute params","context":{"projectName":"fullstack_ai","projectPath":"d:\\FULL STACK AI Projetcs\\fullstack_ai","testIds":["TC001","TC002","TC003","TC004"],"serverMode":"production"}}
+{"timestamp":"2026-04-23T14:15:14.393Z","level":"info","message":"HTTP server started successfully on port 57349"}
+{"timestamp":"2026-04-23T14:15:14.390Z","level":"info","message":"Attempting to start server (attempt 1/3)"}
+{"timestamp":"2026-04-23T14:15:15.690Z","level":"info","message":"Attempting to start HTTP proxy (attempt 1/3)"}
+{"timestamp":"2026-04-23T14:15:15.691Z","level":"info","message":"HTTP proxy started successfully on port 57352"}
+{"timestamp":"2026-04-23T14:15:16.681Z","level":"info","message":"🚀 Starting tunnel client: 78d9133c-e3c4-4dd8-8922-fdec659527e5","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:16.682Z","level":"info","message":"📋 Config: localhost:57352 -> tun.testsprite.com:7300","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:16.682Z","level":"info","message":"🔗 Establishing control connection...","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:17.361Z","level":"info","message":"proxy: [REDACTED]tun.testsprite.com:8080"}
+{"timestamp":"2026-04-23T14:15:16.682Z","level":"info","message":"⏱️ Network timeout: 10000ms, Auth: enabled","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:17.361Z","level":"info","message":"Verifying tunnel connectivity..."}
+{"timestamp":"2026-04-23T14:15:17.364Z","level":"info","message":"Tunnel probe attempt 1/2 through tun.testsprite.com:8080 to http://localhost:5000..."}
+{"timestamp":"2026-04-23T14:15:17.792Z","level":"info","message":"✅ Tunnel established, remote port: 8080","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.066Z","level":"info","message":"🔄 [1] New connection request: d46bded2-978a-4256-94d2-c40c0e2c29cc","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.067Z","level":"info","message":"🌐 [1] Connecting to remote tun.testsprite.com:7300","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.338Z","level":"info","message":"TIME END: remote-connect-1","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.067Z","level":"info","message":"TIME: remote-connect-1","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.338Z","level":"info","message":"local-connect-1","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.610Z","level":"info","message":"✋ [1] Sending Accept message for d46bded2-978a-4256-94d2-c40c0e2c29cc","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.611Z","level":"info","message":"TIME END: connection-1","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.067Z","level":"info","message":"🔗 [1] Starting handleConnection for d46bded2-978a-4256-94d2-c40c0e2c29cc","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.066Z","level":"info","message":"TIME: connection-1","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.611Z","level":"info","message":"🔄 [Proxy-1] Starting proxy: local 127.0.0.1:57352 <-> remote 3.223.9.40:7300","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.338Z","level":"info","message":"📡 [1] Connecting to local localhost:57352","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.340Z","level":"info","message":"TIME END: local-connect-1","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.338Z","level":"info","message":"✅ [1] Remote connection established","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.341Z","level":"info","message":"👋 [1] Hello message sent","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.340Z","level":"info","message":"✅ [1] Local connection established","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.340Z","level":"info","message":"🤝 [1] Starting handshake","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.611Z","level":"info","message":"✅ [1] Connection d46bded2-978a-4256-94d2-c40c0e2c29cc fully established and proxying","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.341Z","level":"info","message":"🔐 [1] Performing authentication","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.610Z","level":"info","message":"✅ [1] Authentication completed","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:18.610Z","level":"info","message":"🔄 [1] Starting data proxy","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:19.190Z","level":"info","message":"📦 [Proxy-1] First data packet transferred","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:19.814Z","level":"info","message":"🔚 [Proxy-1] Local closed after 1203ms (transferred: 489→214 bytes)","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:20.089Z","level":"info","message":"Tunnel probe succeeded on attempt 1: status=404"}
+{"timestamp":"2026-04-23T14:15:20.089Z","level":"info","message":"Tunnel connectivity verified."}
+{"timestamp":"2026-04-23T14:15:20.340Z","level":"info","message":"🔚 [Proxy-1] Remote closed after 1729ms (transferred: 489→214 bytes)","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:29.938Z","level":"info","message":"🔄 [2] New connection request: f1c03856-04aa-4367-9ea5-3ef81bd15e9a","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:29.939Z","level":"info","message":"🔗 [2] Starting handleConnection for f1c03856-04aa-4367-9ea5-3ef81bd15e9a","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:30.171Z","level":"info","message":"TIME END: remote-connect-2","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:29.938Z","level":"info","message":"TIME: connection-2","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:30.172Z","level":"info","message":"📡 [2] Connecting to local localhost:57352","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:30.404Z","level":"info","message":"✅ [2] Authentication completed","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:29.939Z","level":"info","message":"TIME: remote-connect-2","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:29.939Z","level":"info","message":"🌐 [2] Connecting to remote tun.testsprite.com:7300","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:30.172Z","level":"info","message":"✅ [2] Remote connection established","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:30.172Z","level":"info","message":"local-connect-2","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:30.175Z","level":"info","message":"🤝 [2] Starting handshake","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:30.175Z","level":"info","message":"✅ [2] Local connection established","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:30.175Z","level":"info","message":"🔐 [2] Performing authentication","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:30.175Z","level":"info","message":"TIME END: local-connect-2","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:30.175Z","level":"info","message":"👋 [2] Hello message sent","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:30.404Z","level":"info","message":"🔄 [Proxy-2] Starting proxy: local 127.0.0.1:57352 <-> remote 3.223.9.40:7300","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:30.404Z","level":"info","message":"✋ [2] Sending Accept message for f1c03856-04aa-4367-9ea5-3ef81bd15e9a","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:30.405Z","level":"info","message":"TIME END: connection-2","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:30.405Z","level":"info","message":"✅ [2] Connection f1c03856-04aa-4367-9ea5-3ef81bd15e9a fully established and proxying","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:30.404Z","level":"info","message":"🔄 [2] Starting data proxy","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:30.903Z","level":"info","message":"📦 [Proxy-2] First data packet transferred","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:31.585Z","level":"info","message":"🔚 [Proxy-2] Local closed after 1181ms (transferred: 338→306 bytes)","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:31.815Z","level":"info","message":"🔚 [Proxy-2] Remote closed after 1411ms (transferred: 338→306 bytes)","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:31.822Z","level":"info","message":"🔗 [3] Starting handleConnection for 404805cc-93cd-44d7-bcf4-698aaff8fb11","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:32.087Z","level":"info","message":"✅ [3] Remote connection established","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:31.822Z","level":"info","message":"TIME: remote-connect-3","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:32.089Z","level":"info","message":"TIME END: local-connect-3","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:32.352Z","level":"info","message":"✋ [3] Sending Accept message for 404805cc-93cd-44d7-bcf4-698aaff8fb11","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:32.089Z","level":"info","message":"🤝 [3] Starting handshake","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:32.353Z","level":"info","message":"✅ [3] Connection 404805cc-93cd-44d7-bcf4-698aaff8fb11 fully established and proxying","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:31.821Z","level":"info","message":"🔄 [3] New connection request: 404805cc-93cd-44d7-bcf4-698aaff8fb11","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:31.822Z","level":"info","message":"TIME: connection-3","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:31.822Z","level":"info","message":"🌐 [3] Connecting to remote tun.testsprite.com:7300","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:32.353Z","level":"info","message":"🔄 [3] Starting data proxy","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:32.087Z","level":"info","message":"TIME END: remote-connect-3","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:32.087Z","level":"info","message":"📡 [3] Connecting to local localhost:57352","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:32.089Z","level":"info","message":"✅ [3] Local connection established","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:32.088Z","level":"info","message":"local-connect-3","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:32.090Z","level":"info","message":"🔐 [3] Performing authentication","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:32.089Z","level":"info","message":"👋 [3] Hello message sent","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:32.919Z","level":"info","message":"📦 [Proxy-3] First data packet transferred","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:32.353Z","level":"info","message":"TIME END: connection-3","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:32.352Z","level":"info","message":"✅ [3] Authentication completed","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:32.353Z","level":"info","message":"🔄 [Proxy-3] Starting proxy: local 127.0.0.1:57352 <-> remote 3.223.9.40:7300","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:33.957Z","level":"info","message":"🔚 [Proxy-3] Local closed after 1604ms (transferred: 658→431 bytes)","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.222Z","level":"info","message":"🔚 [Proxy-3] Remote closed after 1869ms (transferred: 658→431 bytes)","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.232Z","level":"info","message":"TIME: connection-4","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.512Z","level":"info","message":"📡 [4] Connecting to local localhost:57352","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.232Z","level":"info","message":"🔄 [4] New connection request: d8b089e5-1500-4ff5-a5f3-31defe9a2904","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.512Z","level":"info","message":"✅ [4] Remote connection established","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.791Z","level":"info","message":"✅ [4] Authentication completed","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.514Z","level":"info","message":"👋 [4] Hello message sent","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.791Z","level":"info","message":"✋ [4] Sending Accept message for d8b089e5-1500-4ff5-a5f3-31defe9a2904","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.232Z","level":"info","message":"🌐 [4] Connecting to remote tun.testsprite.com:7300","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.232Z","level":"info","message":"TIME: remote-connect-4","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.232Z","level":"info","message":"🔗 [4] Starting handleConnection for d8b089e5-1500-4ff5-a5f3-31defe9a2904","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.791Z","level":"info","message":"🔄 [Proxy-4] Starting proxy: local 127.0.0.1:57352 <-> remote 3.223.9.40:7300","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.791Z","level":"info","message":"✅ [4] Connection d8b089e5-1500-4ff5-a5f3-31defe9a2904 fully established and proxying","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.514Z","level":"info","message":"🤝 [4] Starting handshake","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.512Z","level":"info","message":"local-connect-4","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.512Z","level":"info","message":"TIME END: remote-connect-4","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.514Z","level":"info","message":"✅ [4] Local connection established","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.514Z","level":"info","message":"🔐 [4] Performing authentication","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.514Z","level":"info","message":"TIME END: local-connect-4","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:35.386Z","level":"info","message":"📦 [Proxy-4] First data packet transferred","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:35.394Z","level":"info","message":"🔚 [Proxy-4] Local closed after 603ms (transferred: 350→294 bytes)","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.791Z","level":"info","message":"TIME END: connection-4","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:34.791Z","level":"info","message":"🔄 [4] Starting data proxy","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:35.672Z","level":"info","message":"🔚 [Proxy-4] Remote closed after 881ms (transferred: 350→294 bytes)","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:35.682Z","level":"info","message":"TIME: connection-5","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:35.916Z","level":"info","message":"✅ [5] Remote connection established","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:35.682Z","level":"info","message":"🔗 [5] Starting handleConnection for 99c22edf-2e8a-4b7c-a374-e349dd972489","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:35.915Z","level":"info","message":"TIME END: remote-connect-5","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:36.149Z","level":"info","message":"✅ [5] Authentication completed","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:35.916Z","level":"info","message":"📡 [5] Connecting to local localhost:57352","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:35.682Z","level":"info","message":"🔄 [5] New connection request: 99c22edf-2e8a-4b7c-a374-e349dd972489","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:35.682Z","level":"info","message":"🌐 [5] Connecting to remote tun.testsprite.com:7300","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:35.683Z","level":"info","message":"TIME: remote-connect-5","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:36.150Z","level":"info","message":"🔄 [Proxy-5] Starting proxy: local 127.0.0.1:57352 <-> remote 3.223.9.40:7300","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:35.916Z","level":"info","message":"local-connect-5","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:35.919Z","level":"info","message":"👋 [5] Hello message sent","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:35.918Z","level":"info","message":"🤝 [5] Starting handshake","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:35.918Z","level":"info","message":"TIME END: local-connect-5","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:35.918Z","level":"info","message":"✅ [5] Local connection established","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:35.919Z","level":"info","message":"🔐 [5] Performing authentication","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:36.653Z","level":"info","message":"📦 [Proxy-5] First data packet transferred","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:36.669Z","level":"info","message":"🔚 [Proxy-5] Local closed after 519ms (transferred: 658→431 bytes)","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:36.150Z","level":"info","message":"✅ [5] Connection 99c22edf-2e8a-4b7c-a374-e349dd972489 fully established and proxying","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:36.150Z","level":"info","message":"✋ [5] Sending Accept message for 99c22edf-2e8a-4b7c-a374-e349dd972489","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:36.150Z","level":"info","message":"TIME END: connection-5","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:36.150Z","level":"info","message":"🔄 [5] Starting data proxy","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:36.900Z","level":"info","message":"🔚 [Proxy-5] Remote closed after 750ms (transferred: 658→431 bytes)","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:36.903Z","level":"info","message":"🔄 [6] New connection request: 6c6379fc-a2bf-4744-9341-84ca63de807f","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:37.146Z","level":"info","message":"TIME END: remote-connect-6","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:36.904Z","level":"info","message":"TIME: connection-6","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:37.390Z","level":"info","message":"✅ [6] Authentication completed","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:37.147Z","level":"info","message":"📡 [6] Connecting to local localhost:57352","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:37.391Z","level":"info","message":"🔄 [Proxy-6] Starting proxy: local 127.0.0.1:57352 <-> remote 3.223.9.40:7300","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:36.904Z","level":"info","message":"TIME: remote-connect-6","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:36.904Z","level":"info","message":"🌐 [6] Connecting to remote tun.testsprite.com:7300","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:36.904Z","level":"info","message":"🔗 [6] Starting handleConnection for 6c6379fc-a2bf-4744-9341-84ca63de807f","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:37.391Z","level":"info","message":"✅ [6] Connection 6c6379fc-a2bf-4744-9341-84ca63de807f fully established and proxying","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:37.149Z","level":"info","message":"TIME END: local-connect-6","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:37.147Z","level":"info","message":"✅ [6] Remote connection established","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:37.150Z","level":"info","message":"👋 [6] Hello message sent","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:37.147Z","level":"info","message":"local-connect-6","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:37.150Z","level":"info","message":"🔐 [6] Performing authentication","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:37.150Z","level":"info","message":"🤝 [6] Starting handshake","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:37.150Z","level":"info","message":"✅ [6] Local connection established","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:37.915Z","level":"info","message":"📦 [Proxy-6] First data packet transferred","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:37.390Z","level":"info","message":"✋ [6] Sending Accept message for 6c6379fc-a2bf-4744-9341-84ca63de807f","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:37.390Z","level":"info","message":"🔄 [6] Starting data proxy","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:37.391Z","level":"info","message":"TIME END: connection-6","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:38.165Z","level":"info","message":"🔚 [Proxy-6] Remote closed after 774ms (transferred: 394→538 bytes)","context":{"tunnelVersion":"1"}}
+{"timestamp":"2026-04-23T14:15:37.924Z","level":"info","message":"🔚 [Proxy-6] Local closed after 533ms (transferred: 394→538 bytes)","context":{"tunnelVersion":"1"}}
